@@ -20,6 +20,7 @@ def clasificar_compromiso(duracion_segundos: int, numero_clics: int) -> str:
         return "Medio"
 
 
+
 def generar_informe_sesiones(sesiones: list[list]) -> None:
     """
     Recorre la matriz de sesiones y muestra el ID del cliente y su clasificación.
